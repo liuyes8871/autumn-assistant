@@ -78,13 +78,13 @@
   },
   "companyDirectory": {
     "cohort": "2027",
-    "directorySourceCompanyCount": 18,
-    "activeRecruitingCompanyCount": 18,
-    "officialEntryCount": 18,
+    "directorySourceCompanyCount": 19,
+    "activeRecruitingCompanyCount": 19,
+    "officialEntryCount": 19,
     "entryLeadCount": 0,
     "companiesWithEligibleJobs": 3,
     "eligibleJobCount": 928,
-    "lastDiscoveryAt": "2026-12-16T13:05:14.282513+00:00",
+    "lastDiscoveryAt": "2026-12-17T07:56:30.108372+00:00",
     "lastVerifiedAt": "2026-09-04"
   },
   "shards": [
